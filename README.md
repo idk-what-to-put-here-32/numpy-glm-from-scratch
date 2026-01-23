@@ -94,7 +94,7 @@ Iteration 2:
 ### Visualise 
 The notebook will also create a plot of how the predicted claim frequency varies with driver age.
 
-![graph](./assets/glm_output.png)
+![graph](./glm_output.png)
 
 ## Motivation 
 While modern libraries like H2O or statsmodels make modelling easy, they act as "black boxes." I wanted to build a GLM from the ground up to deeply understand the Iteratively Reweighted Least Squares (IRLS) algorithm that sits as the underlying mathematical foundation of the insurance industry. 
