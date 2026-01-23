@@ -59,7 +59,7 @@ Run the following commands to clone the repository and install the necessary dep
 
 ```bash
 # Clone the repository
-git clone [https://github.com/yourusername/Poisson-GLM-From-Scratch.git](https://github.com/yourusername/Poisson-GLM-From-Scratch.git)
+git clone [https://github.com/leo-yuu32/Poisson-GLM-From-Scratch.git](https://github.com/leo-yuu32/Poisson-GLM-From-Scratch.git)
 
 # Navigate to the project directory
 cd numpy-glm-from-scratch
