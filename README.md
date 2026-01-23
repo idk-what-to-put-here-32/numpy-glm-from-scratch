@@ -62,10 +62,10 @@ Run the following commands to clone the repository and install the necessary dep
 git clone [https://github.com/yourusername/Poisson-GLM-From-Scratch.git](https://github.com/yourusername/Poisson-GLM-From-Scratch.git)
 
 # Navigate to the project directory
-cd Poisson-GLM-From-Scratch
+cd numpy-glm-from-scratch
 
 # Install dependencies
-pip install numpy pandas matplotlib scikit-learn
+pip install -r requirements.txt
 ```
 (Note: Scikit-learn is used solely for fetching the OpenML dataset, not for modelling.)
 
@@ -73,10 +73,12 @@ pip install numpy pandas matplotlib scikit-learn
 
 ### 1. Run the Jupyter Notebook
 ```bash
-jupyter notebook notebooks/poisson_glm_from_scratch.ipynb
+jupyter notebook
 ```
+### 2. Open the Jupyter Notebook
+Click 'poisson_glm_from_scratch.ipynb'.
 
-### 2. Monitor Convergence
+### 3. Monitor Convergence
 The notebook will output the log-likelihood maximization steps in real-time:
 ```text
 Training Poisson GLM using Newton-Raphson method...
@@ -91,7 +93,7 @@ Iteration 2:
 ...
 ```
 
-### Visualise 
+### 4. Visualise 
 The notebook will also create a plot of how the predicted claim frequency varies with driver age.
 
 ![graph](./glm_output.png)
