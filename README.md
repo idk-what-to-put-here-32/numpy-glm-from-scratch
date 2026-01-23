@@ -76,7 +76,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 ### 2. Open the Jupyter Notebook
-Click 'poisson_glm_from_scratch.ipynb'.
+Click `poisson_glm_from_scratch.ipynb`.
 
 ### 3. Monitor Convergence
 The notebook will output the log-likelihood maximization steps in real-time:
