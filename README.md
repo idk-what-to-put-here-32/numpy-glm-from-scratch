@@ -1,5 +1,5 @@
 # Poisson GLM from Scratch
-### Bare-Metal Implementation of Actuarial Frequency Modelling using NumPy & Newton-Raphson.
+### Implementation of Actuarial Frequency Modelling using NumPy & Newton-Raphson.
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![NumPy](https://img.shields.io/badge/Library-NumPy-orange)
@@ -8,11 +8,11 @@
 
 ## **Project Overview**
 
-This project is a fundamental reconstruction of a Generalized Linear Model (GLM) solver, built entirely from scratch using **NumPy**. It strips away the abstraction of high-level libraries (like `statsmodels` or `scikit-learn`) to expose the mathematical engine that drives actuarial pricing.
+Built a custom Frequency Poisson GLM from scratch using NumPy, bypassing high-level abstractions like `statsmodels`. Directly implements the mathematics that are the foundations of actuarial pricing.
 
-The project models **Claim Frequency** using the French Motor Third-Party Liability dataset (ID 41214). Instead of calling a `.fit()` method, it explicitly implements the **Newton-Raphson** optimisation algorithm (Iteratively Reweighted Least Squares) to solve for Maximum Likelihood Estimates (MLE).
+The project models **Claim Frequency** using the French Motor Third-Party Liability dataset (ID 41214). Instead of calling a `.fit()` method, it explicitly implements the **Newton-Raphson** optimisation algorithm and Iteratively Reweighted Least Squares iteration, using Matrix Algebra to solve for Maximum Likelihood Estimates.
 
-This tool validates the mathematical theory behind insurance rating, handling matrix operations, link functions, and exposure offsets manually to quantify risk factors such as Driver Age and Vehicle Power.
+This tool implements the mathematical theory behind insurance rating, handling matrix operations, link functions, and exposure offsets manually to quantify risk factors such as Driver Age and Vehicle Power.
 
 ## **Key Features**
 
