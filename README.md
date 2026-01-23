@@ -97,6 +97,6 @@ The notebook will also create a plot of how the predicted claim frequency varies
 ![graph](./glm_output.png)
 
 ## Motivation 
-While modern libraries like H2O or statsmodels make modelling easy, they act as "black boxes." I wanted to build a GLM from the ground up to deeply understand the Iteratively Reweighted Least Squares (IRLS) algorithm that sits as the underlying mathematical foundation of the insurance industry. 
+While modern libraries like `H2O` or `statsmodels` make modelling easy, they act as "black boxes." I wanted to build a GLM from the ground up to deeply understand the Iteratively Reweighted Least Squares (IRLS) algorithm that sits as the underlying mathematical foundation of the insurance industry. 
 
 By manually handling the Hessian Matrix and Gradient Vector, this project bridges the gap between my mathematical knowledge and real world data, demonstrating exactly how a GLM is built from insurance data.
